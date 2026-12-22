@@ -45,7 +45,7 @@ hardware    : Raspberry Pi · Arduino
 
 ### Let's Talk
 
-Always open to collaborating on **econophysics & quant ML**, **AI / video automation**, or debating **philosophy, physics, reality, and existence**.
+Always open to collaborating on **econophysics & quant ML**, **AI / video automation**, or debating **math, geometry, physics, reality, and existence**.
 
 [![X](https://img.shields.io/badge/X-111111?style=flat-square&logo=x&logoColor=white)](https://x.com/tlgoa)
 [![Instagram](https://img.shields.io/badge/Instagram-111111?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/tlgoa_)
