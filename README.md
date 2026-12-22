@@ -5,7 +5,7 @@ tlgoa — researcher, builder, terminal minimalist
 $ cat profile.yml
 education:
   - PhD in Economics · Ege University (in progress)
-  - Dual degrees in Economics & Science
+  - Dual honours degrees in Economics & Science
 
 focus:
   - Econophysics for financial markets & macroeconomics
