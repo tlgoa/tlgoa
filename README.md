@@ -8,9 +8,9 @@ education:
   - Dual degrees in Economics & Science
 
 focus:
-  - Financial technologies & quantitative ML for markets
-  - Local AI pipelines & autonomous media generation
-  - Video AI models & LLM-powered briefing automation
+  - Econophysics for financial markets & macroeconomics
+  - Financial technologies & quantitative ML
+  - Local AI pipelines, video AI models & LLM briefing automation
 
 motto: "Let's run frontier models on a dishwasher."
 note:  "Read your Bible."
@@ -18,7 +18,7 @@ note:  "Read your Bible."
 
 ### Current Work
 
-- **Economics & ML:** Returning to my PhD in Economics at **Ege University**, exploring advanced machine learning methods for financial markets and forecasting.
+- **Econophysics & ML:** Returning to my PhD in Economics at **Ege University**, developing econophysics methods and machine learning approaches for financial markets and macroeconomic systems.
 - **Local AI Video Automation:** Building a purely local AI-powered video engine for **[TMarketRadar (TMR)](https://linktr.ee/tmarketradar)** — publishing daily financial markets and global news video briefings driven by LLMs and automated rendering pipelines.
 - **Open Source:** Creating lightweight, offline-first, privacy-focused terminal tools.
 
@@ -45,12 +45,12 @@ hardware    : Raspberry Pi · Arduino
 
 ### Let's Talk
 
-Always open to collaborating on **AI / video automation**, **quant ML**, or debating **philosophy, physics, reality, and existence**.
+Always open to collaborating on **econophysics & quant ML**, **AI / video automation**, or debating **philosophy, physics, reality, and existence**.
 
 [![X](https://img.shields.io/badge/X-111111?style=flat-square&logo=x&logoColor=white)](https://x.com/tlgoa)
 [![Instagram](https://img.shields.io/badge/Instagram-111111?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/tlgoa_)
 [![TMarketRadar](https://img.shields.io/badge/TMarketRadar-111111?style=flat-square&logo=linktree&logoColor=white)](https://linktr.ee/tmarketradar)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=flat-square&logo=buy-me-a-coffee&logoColor=black)](https://whop.com/tmrai/tip-jar-86-b71e/)
+[![Tip Jar](https://img.shields.io/badge/Support_%2F_Tip_Jar-ffdd00?style=flat-square)](https://whop.com/tmrai/tip-jar-86-b71e/)
 
 ---
 
